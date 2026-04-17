@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 🔹 I’m currently working on<br>Building interactive dashboards and automating data pipelines using Python, SQL, and Power BI to turn raw data into actionable insights.<br><br>🔹 I’m looking to collaborate on<br>Real-world data analytics projects involving dashboards, business insights, and machine learning models.<br><br>🔹 I’m looking for help with<br>Advanced machine learning techniques and scaling data solutions for large datasets.<br><br>🔹 I’m currently learning<br>Advanced analytics, machine learning, and improving data storytelling with Power BI & Tableau.<br><br>🔹 Ask me about<br>Data analysis, dashboards, SQL queries, Python (Pandas), and turning business problems into data-driven solutions.<br><br>🔹 Fun fact<br>I reduced manual reporting time by 40% using automation—and I enjoy making data speak visually 📊
 
 
